@@ -1,6 +1,6 @@
 # Database Schema
 
-> Auto-generated from `src/lib/db/schema.ts` on 2026-03-14 11:42:54 UTC
+> Auto-generated from `src/lib/db/schema.ts` on 2026-03-14 12:02:51 UTC
 
 **ORM:** Drizzle ORM | **Database:** SQLite (better-sqlite3) | **Storage:** `data/bikeshop.db`
 
