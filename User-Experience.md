@@ -3,26 +3,26 @@
 > AI-generated documentation — auto-updated on every push to main.
 
 ## 🛒 Customer Journey
-The customer begins by browsing the homepage to view featured bikes and categories. They select a category to explore the available bikes. After finding a product of interest, they view its details, specifications, and reviews. The customer adds the product to their shopping cart and proceeds to checkout. They enter their delivery or pickup information and complete the payment process. After confirming their order, they receive a confirmation message and can track their order status in their account.
+The customer starts by browsing the homepage to view featured bikes and categories. They select a category to explore the catalog of bikes with filters and sorting options. Upon choosing a specific product, they view detailed specifications and customer reviews. The customer adds the product to their cart and adjusts the quantity as needed. They proceed to checkout, entering delivery or pickup options along with their address and payment information. After confirming their order, they receive a confirmation of their purchase. Finally, they can track their order status through the order history page.
 
 ## 📄 Pages
-| Page                       | URL                     | What It Does                                      |
-|---------------------------|-------------------------|---------------------------------------------------|
+| Page                       | URL                     | What It Does                                     |
+|---------------------------|-------------------------|--------------------------------------------------|
 | Home                      | /                       | Displays hero section, featured bikes, and categories. |
-| Catalog                   | /bikes                  | Lists all bikes with filters and sorting options. |
-| Product Detail            | /bikes/[slug]           | Shows product details, specifications, and reviews. |
-| Shopping Cart             | /cart                   | Allows users to view and modify their cart items. |
-| Checkout                  | /checkout               | Collects delivery/pickup information and payment details. |
-| Order Confirmation        | /checkout/confirmation   | Displays order confirmation details after purchase. |
-| Order History             | /orders                 | Lists past orders for the customer.               |
-| Order Detail              | /orders/[num]           | Shows detailed status timeline for a specific order. |
-| Wishlist                  | /wishlist               | Displays saved items for later purchase.          |
-| Search Results            | /search                 | Shows product search results based on user queries. |
-| Customer Profile          | /account                | Allows users to manage their profile information.  |
-| Admin Dashboard           | /admin                  | Displays KPIs and revenue charts for admin users.  |
-| Product Management        | /admin/products         | Enables CRUD operations for product management.    |
-| Inventory Management      | /admin/inventory        | Manages stock levels for products.                 |
-| Analytics Reports         | /admin/reports          | Provides analytics and insights for the admin.     |
+| Catalog                   | /bikes                  | Shows a list of bikes with filters and sorting options. |
+| Product Detail            | /bikes/[slug]          | Provides detailed specifications, reviews, and images of a selected bike. |
+| Shopping Cart             | /cart                   | Allows users to view and modify items in their shopping cart. |
+| Checkout                  | /checkout               | Collects delivery/pickup options, address, and payment information. |
+| Order Confirmation        | /checkout/confirmation   | Displays confirmation of the order after checkout. |
+| Order History             | /orders                 | Lists past orders for the user to review. |
+| Order Detail              | /orders/[num]          | Shows detailed information and status timeline of a specific order. |
+| Wishlist                  | /wishlist               | Displays items that the user has saved for later. |
+| Search Results            | /search                 | Shows results based on user search queries. |
+| Customer Profile          | /account                | Allows users to manage their account information. |
+| Admin Dashboard           | /admin                  | Provides an overview of KPIs and revenue charts for admin users. |
+| Product Management        | /admin/products         | Enables CRUD operations for products in the store. |
+| Inventory Management      | /admin/inventory        | Allows admins to manage stock levels of products. |
+| Analytics Reports         | /admin/reports          | Displays analytics data for business insights. |
 
 ## 🎨 Design System
 ### Colors
@@ -34,31 +34,31 @@ The customer begins by browsing the homepage to view featured bikes and categori
 - Muted: #94a3b8
 
 ### Typography
-- Font Family: Inter, system-ui, sans-serif
-- Heading Sizes: 3xl for section headings, lg for subheadings
-- Body Sizes: Standard body text size
+- Font Family: Inter (sans-serif)
+- Heading Sizes: H1 - 3xl, H2 - 2xl, H3 - xl
+- Body Sizes: Base - lg, Small - md
 
 ### Components
 - Badge: Displays status or count.
 - Bike Image Placeholder: Placeholder for bike images.
-- Button: Standard clickable button.
-- Card: Displays product or content in a card format.
-- Countdown Banner: Shows time-limited offers.
+- Button: Standard clickable button for actions.
+- Card: Container for displaying product information.
+- Countdown Banner: Displays time-sensitive promotions.
 - Dialog: Modal for user interactions.
-- Empty State: Indicates no content available.
-- Input: Standard input field for forms.
+- Empty State: Message displayed when no content is available.
+- Input: Standard input fields for forms.
 - Loading Spinner: Indicates loading state.
-- Pagination: Navigates through multiple pages of content.
-- Price Display: Shows product pricing.
+- Pagination: Navigation for multi-page content.
+- Price Display: Formats and displays product prices.
 - Select: Dropdown for selecting options.
 - Skeleton: Placeholder for loading content.
-- Star Rating: Displays product ratings.
+- Star Rating: Displays user ratings for products.
 - Textarea: Multi-line input for user comments.
 
 ### Animations
-- Fade-in effects for page transitions.
-- Hover effects on buttons and links to enhance interactivity.
-- Smooth transitions for loading states, such as spinners and skeletons.
+- Hover effects: Buttons and links change color on hover.
+- Transitions: Smooth fade-in for elements when they appear.
+- Loading states: Spinning loader displayed during data fetching.
 
 ## 📱 Responsive Design
-The app is designed to adapt seamlessly across mobile, tablet, and desktop devices, ensuring an optimal viewing experience. On mobile, the layout stacks vertically with touch-friendly elements. On tablet, the layout adjusts to utilize more screen space while maintaining usability. On desktop, the design expands to show additional content and features in a grid or multi-column format.
+The app is designed to be fully responsive, adapting layouts for mobile, tablet, and desktop views. On mobile, elements stack vertically for easy navigation, while on tablet and desktop, elements are arranged in a grid for optimal use of screen space. The design maintains usability and accessibility across all devices.
