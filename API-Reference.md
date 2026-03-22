@@ -1,6 +1,6 @@
 # API Reference
 
-> Auto-generated from source code on 2026-03-22 09:12:08 UTC
+> Auto-generated from source code on 2026-03-22 10:08:10 UTC
 
 ## Authentication
 
