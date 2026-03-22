@@ -1,6 +1,6 @@
 # Architecture
 
-> Auto-generated on 2026-03-21 09:15:26 UTC
+> Auto-generated on 2026-03-22 09:12:08 UTC
 
 ## Tech Stack
 
